@@ -1,0 +1,31 @@
+subject_definitions:
+<Subject 1> is HE, a real actor whose look comes from <Picture 3> and whose face comes from <Picture 4>: a man of about twenty-eight, short black hair, a light grey crew-neck sweater, dark blue jeans, a little stiff and nervous.
+<Subject 2> is SHE, a real actress whose look comes from <Picture 5> and whose face comes from <Picture 6>: a woman of about twenty-seven, shoulder-length black hair, a dark green knitted cardigan over a white T-shirt, a beige canvas bag on her shoulder.
+<Subject 3> is the cafe corner in <Picture 7>: a small dark wooden table against a large wooden-framed window, one chair on each side, soft afternoon daylight from the window behind the table.
+<Subject 4> is his black phone, about 15 cm long, held at his ear in <Picture 1>.
+<Subject 5> is the white coffee cup on the table, about 8 cm tall.
+<Picture 1> is the first frame of [Shot 1].
+<Picture 2> is the first frame of [Shot 2].
+
+summary:
+[keyframe completion + reference generation] <Subject 1> whispers an escape plan into his phone, looks up, and finds <Subject 2>, his blind date, already standing at the table.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1], [Shot 2]): fully_preserved - face, hair and grey sweater are retained.
+<Subject 2> (appears in [Shot 2]): fully_preserved - face, hair, green cardigan and canvas bag are retained.
+<Subject 3> (appears in [Shot 1], [Shot 2]): fully_preserved - the table, the window and the daylight are retained.
+<Subject 4> (appears in [Shot 1], [Shot 2]): fully_preserved - the same single black phone, its screen facing away from the camera.
+<Subject 5> (appears in [Shot 1], [Shot 2]): fully_preserved - the same single white cup stays on the table.
+<Picture 1> ([Shot 1] first frame): fully_preserved - the video begins from this frame.
+<Picture 2> ([Shot 2] first frame): fully_preserved - the second shot begins from this frame.
+
+detailed_description:
+The target video is a realistic light urban comedy in vertical 9:16, real actors in a real small cafe on an old street, soft natural afternoon window light, visible skin texture, phone-camera clarity. Fixed camera in every shot.
+[Shot 1] The shot begins from <Picture 1>, a medium shot of <Subject 1> alone at the table. His left hand shields his mouth, his eyes dart sideways toward the aisle, and <Subject 1> (S1), a man in his late twenties with a young mid-pitched voice, whispering a little fast and nervous, says into <Subject 4>, <d>[Chinese] 十分钟后打给我，就说我家着火了。</d> His lips close, he lowers <Subject 4> from his ear and gives one small satisfied nod.
+[Shot 2] At 00:05.000, the camera cuts to <Picture 2>, a wider two-person shot from the aisle. <Subject 2> stands beside the empty chair on the right, smiling politely with closed lips, her eyes on <Subject 1>. <Subject 1>, seated on the left, startles with wide eyes, his right hand pressing <Subject 4> face down on the table. He springs to his feet too fast, his thigh knocks the edge of the table, <Subject 5> rattles and settles upright, and he gives her a stiff, embarrassed smile. Both of them keep their lips closed.
+
+overall_soundscape:
+Low cafe murmur, a hushed male whisper, a phone set down on wood, a chair scraping, a thud against the table and a cup rattling.
+
+non_diegetic_music:
+N/A

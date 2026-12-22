@@ -1,0 +1,36 @@
+subject_definitions:
+<Subject 1> is HE, a real actor whose look comes from <Picture 4> and whose face comes from <Picture 5>: a man of about twenty-eight, short black hair, a light grey crew-neck sweater, dark blue jeans, a little stiff and nervous.
+<Subject 2> is SHE, a real actress whose look comes from <Picture 6> and whose face comes from <Picture 7>: a woman of about twenty-seven, shoulder-length black hair, a dark green knitted cardigan over a white T-shirt, a beige canvas bag hanging on the back of her chair.
+<Subject 3> is the cafe corner in <Picture 8>: a small dark wooden table against a large wooden-framed window, one chair on each side, soft afternoon daylight from the window behind the table.
+<Subject 4> is his black phone, about 15 cm long, held in his right hand.
+<Subject 5> is her white phone, about 15 cm long, held in her right hand.
+<Subject 6> is the pair of white coffee cups on the table, each about 8 cm tall, almost empty.
+<Picture 1> is the first frame of [Shot 1].
+<Picture 2> is the first frame of [Shot 2].
+<Picture 3> is the first frame of [Shot 3].
+
+summary:
+[keyframe completion + reference generation] On the phone, <Subject 1> chooses to stay with her; then <Subject 2> answers her own rescue call, and both realise they had planned the same escape.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1], [Shot 2], [Shot 3]): fully_preserved - face, hair and grey sweater are retained.
+<Subject 2> (appears in [Shot 1], [Shot 2], [Shot 3]): fully_preserved - face, hair and green cardigan are retained.
+<Subject 3> (appears in [Shot 1], [Shot 2], [Shot 3]): fully_preserved - the table, the window and the daylight are retained.
+<Subject 4> (appears in [Shot 1], [Shot 3]): fully_preserved - the same single black phone stays in his right hand, its screen facing away from the camera.
+<Subject 5> (appears in [Shot 2], [Shot 3]): fully_preserved - the same single white phone stays in her right hand, its screen facing away from the camera.
+<Subject 6> (appears in [Shot 1], [Shot 2], [Shot 3]): fully_preserved - the white cups stay on the table.
+<Picture 1> ([Shot 1] first frame): fully_preserved - the video begins from this frame.
+<Picture 2> ([Shot 2] first frame): fully_preserved - the second shot begins from this frame.
+<Picture 3> ([Shot 3] first frame): fully_preserved - the third shot begins from this frame.
+
+detailed_description:
+The target video is a realistic light urban comedy in vertical 9:16, real actors in a real small cafe on an old street, soft natural afternoon window light, visible skin texture, phone-camera clarity. Fixed camera in every shot.
+[Shot 1] The shot begins from <Picture 1>, a close shot of <Subject 1> over the blurred shoulder of <Subject 2>, who has her back to the camera. With <Subject 4> at his ear and his eyes on <Subject 2>, <Subject 1> (S1), a man in his late twenties with a young mid-pitched voice, a little hesitant, says into the phone, <d>[Chinese] 着火了？那，让它再烧会儿。</d> His lips close, and a shy smile slips out while his eyes stay on her.
+[Shot 2] At 00:04.500, the camera cuts to <Picture 2>, a close shot of <Subject 2> over the blurred shoulder of <Subject 1>, who has his back to the camera. <Subject 5> buzzes in her right hand. Amused, she presses her lips together to hold back a laugh, lifts <Subject 5> to her ear, raises her eyes to <Subject 1>, and <Subject 2> (S2), a woman in her late twenties with a clear, bright, unhurried voice, says into the phone, <d>[Chinese] 我妈没事了，别打了。</d> Her lips close and one eyebrow lifts at him.
+[Shot 3] At 00:09.500, the camera cuts to <Picture 3>, a medium two-person shot from the aisle, <Subject 1> on the left and <Subject 2> on the right, each holding a phone lowered beside the chin. They stare at each other with wide eyes for a beat, lips closed, then both burst out laughing at the same moment, his shoulders shaking, her free hand covering her mouth. The shot ends with both of them laughing, eyes on each other.
+
+overall_soundscape:
+Low cafe murmur, a man speaking softly into a phone, a phone vibrating in a hand, a woman speaking into a phone, then two people bursting into laughter.
+
+non_diegetic_music:
+N/A

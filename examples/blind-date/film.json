@@ -1,0 +1,54 @@
+{
+  "title": "救场电话",
+  "parts": [
+    {
+      "dir": "s1",
+      "take": "plain_1"
+    },
+    {
+      "dir": "s2",
+      "take": "plain_1"
+    },
+    {
+      "dir": "s3",
+      "take": "plain_1"
+    }
+  ],
+  "screen_text": [
+    {
+      "where": "第 2 段开头",
+      "text": "十分钟后"
+    }
+  ],
+  "finish": {
+    "subtitles": true,
+    "cards": [
+      {
+        "text": "十分钟后",
+        "start": 7.17,
+        "end": 8.97,
+        "style": "subtitle",
+        "y": 0.14,
+        "size": 92
+      }
+    ],
+    "sfx": [
+      {
+        "file": "audio/buzz.wav",
+        "at": 10.52,
+        "gain": 0.6
+      },
+      {
+        "file": "audio/buzz_her.wav",
+        "at": 17.77,
+        "gain": 0.5
+      },
+      {
+        "file": "audio/buzz_her.wav",
+        "at": 18.77,
+        "gain": 0.5
+      }
+    ],
+    "fade_out": 0.4
+  }
+}

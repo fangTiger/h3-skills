@@ -1,0 +1,31 @@
+subject_definitions:
+<Subject 1> is HE, a real actor whose look comes from <Picture 3> and whose face comes from <Picture 4>: a man of about twenty-eight, short black hair, a light grey crew-neck sweater, dark blue jeans, a little stiff and nervous.
+<Subject 2> is SHE, a real actress whose look comes from <Picture 5> and whose face comes from <Picture 6>: a woman of about twenty-seven, shoulder-length black hair, a dark green knitted cardigan over a white T-shirt, a beige canvas bag hanging on the back of her chair.
+<Subject 3> is the cafe corner in <Picture 7>: a small dark wooden table against a large wooden-framed window, one chair on each side, soft afternoon daylight from the window behind the table.
+<Subject 4> is his black phone, about 15 cm long, lying face down on the table beside his hand.
+<Subject 5> is the pair of white coffee cups on the table, each about 8 cm tall, almost empty.
+<Picture 1> is the first frame of [Shot 1].
+<Picture 2> is the first frame of [Shot 2].
+
+summary:
+[keyframe completion + reference generation] <Subject 1> and <Subject 2> are laughing together like old friends when his phone buzzes on the table, and his smile freezes.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1], [Shot 2]): fully_preserved - face, hair and grey sweater are retained.
+<Subject 2> (appears in [Shot 1], [Shot 2]): fully_preserved - face, hair and green cardigan are retained.
+<Subject 3> (appears in [Shot 1], [Shot 2]): fully_preserved - the table, the window and the daylight are retained.
+<Subject 4> (appears in [Shot 1], [Shot 2]): fully_preserved - the same single black phone, face down on the table, visible in every frame.
+<Subject 5> (appears in [Shot 1], [Shot 2]): fully_preserved - the white cups stay on the table.
+<Picture 1> ([Shot 1] first frame): fully_preserved - the video begins from this frame.
+<Picture 2> ([Shot 2] first frame): fully_preserved - the second shot begins from this frame.
+
+detailed_description:
+The target video is a realistic light urban comedy in vertical 9:16, real actors in a real small cafe on an old street, soft natural afternoon window light, visible skin texture, phone-camera clarity. Fixed camera in every shot.
+[Shot 1] The shot begins from <Picture 1>. <Subject 1> on the left and <Subject 2> on the right are already laughing hard at the same joke, eyes on each other; she claps one hand on the table edge and his shoulders shake. Then <Subject 4> buzzes and trembles against the wood beside his hand.
+[Shot 2] At 00:03.000, the camera cuts to <Picture 2>, a close shot of <Subject 1> over the blurred shoulder of <Subject 2>, who has her back to the camera. <Subject 4> keeps buzzing on the table. Caught out, his laugh stops halfway with the smile stuck on his face; his eyes drop to <Subject 4>, then lift back to <Subject 2>, and he swallows. The shot ends with his lips closed, his eyes on her, the phone still buzzing.
+
+overall_soundscape:
+Low cafe murmur, a man and a woman laughing together, then a phone vibrating hard against a wooden table.
+
+non_diegetic_music:
+N/A

@@ -1,0 +1,26 @@
+subject_definitions:
+<Subject 1> is the craftsman Lu Ban, a real actor whose look comes from <Picture 2> and whose face comes from <Picture 3>: a tall heavy man of about fifty, short grey beard, high topknot with a wooden pin, ochre-red coarse tunic, worn dark leather apron, a big practical gauntlet of pale hardwood blocks, wooden gears and hemp rope on his right forearm.
+<Subject 2> is the thinker Mozi, a real actor whose look comes from <Picture 4> and whose face comes from <Picture 5>: a lean wiry man of about forty-five, sun-darkened skin, close-cropped hair, small tuft of beard, black coarse robe, a very long off-white cloth belt, straw sandals.
+<Subject 3> is the real street set in <Picture 6>: packed earth and cracked stone slabs, timber scaffolds, wooden towers, grey-tiled workshops, stacked logs, hard side sunlight and floating dust.
+<Picture 1> is the first frame of [Shot 1]: the wooden gauntlet punching toward the lens while <Subject 2> leans back.
+<Picture 7> is the last frame of [Shot 1]: the two men forehead to forehead, the belt stretched tight around the gauntlet.
+
+summary:
+[keyframe completion + reference generation] One unbroken live-action take from <Picture 1> to <Picture 7>. The long belt of <Subject 2> knots itself around the wooden gauntlet of <Subject 1>, who cannot pull free; from then on the two men are tied together and every move is made by pulling on that belt, until they lock forehead to forehead.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - face, topknot, beard, tunic, apron and gauntlet are retained.
+<Subject 2> (appears in [Shot 1]): fully_preserved - face, cropped hair, black robe and off-white belt are retained; one end of the belt stays around his waist, the other end stays knotted on the gauntlet.
+<Subject 3> (appears in [Shot 1]): fully_preserved - the street set and side sunlight are retained.
+<Picture 1> ([Shot 1] first frame): fully_preserved - the video begins exactly from this frame.
+<Picture 7> ([Shot 1] last frame): fully_preserved - the video ends on this frame.
+
+detailed_description:
+The target video is a live-action period martial-arts film in vertical 9:16, real stunt performers on a real dusty set, natural sunlight, 35mm film grain, muted earthy colours, true body weight and natural motion blur. It is a single continuous take with a fast tracking camera kept close, so both fighters are large, clear figures. One continuous off-white belt runs from the waist of <Subject 2> to a thick knot on the wooden gauntlet of <Subject 1>; after it is tied, this knot and the stretched belt are visible in every frame until the end. The fight is fast, as four big, distinct moves, each with a hard visible contact that directly triggers the next.
+[Shot 1] The shot begins from <Picture 1>, already at full speed. The gauntlet of <Subject 1> tears past the chest of <Subject 2>, who spins with it, and his long belt whips three times around the wooden fist. The camera rushes in close on the gauntlet as the thick white coils cinch into a tight knot over the wooden knuckles; <Subject 1> jerks his arm back twice, hard, and the knot holds; he stares at it, then at <Subject 2>, who leans back with the belt wrapped around his own hand and a thin smile. One: <Subject 2> hauls the belt, <Subject 1> is dragged forward off balance, straight into a kick that lands flat on his leather apron with a burst of dust. Two: <Subject 1> roars, grabs the belt with both hands and swings <Subject 2> on it over his head like a hammer, slamming him into a stack of logs that burst apart, the belt still stretched between them. Three: <Subject 2> springs up from the rolling logs and pulls; <Subject 1> lets the pull carry him in and brings the knotted gauntlet down, <Subject 2> twists aside, and the fist smashes a stone slab to pieces right beside him. Four: <Subject 2> loops the slack over the neck of <Subject 1> and yanks him down; <Subject 1> tears it off over his head and hauls back. Both pull at the same instant and slam forehead to forehead with the belt taut between them. The shot ends on <Picture 7>.
+
+overall_soundscape:
+Raw close fight sounds: a heavy wooden gauntlet cutting the air, cloth cracking tight, dull body blows on leather, grunts and hard breaths, logs crashing down, sandals scraping, a stone slab bursting, feet pounding up a wooden post, bodies hitting packed earth, a thin line drawn tight.
+
+non_diegetic_music:
+N/A

@@ -1,0 +1,5 @@
+pillow>=10.0
+numpy>=1.26
+pytest>=8.0
+# 台词核对和自动字幕，仅苹果芯片；没装也能出片，只是不会自动核对
+mlx-whisper>=0.4; sys_platform == "darwin" and platform_machine == "arm64"

@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+log/
+# 生成的片段、审片图和状态文件
+**/takes/
+**/review/
+**/output/
+**/chain/
+state.json
+_old/
+# 自己的片子默认不进仓库
+/shorts/

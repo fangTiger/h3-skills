@@ -1,0 +1,28 @@
+subject_definitions:
+<Subject 1> is the craftsman Lu Ban, a real actor whose look comes from <Picture 2> and whose face comes from <Picture 3>: a tall heavy man of about fifty, short grey beard, high topknot with a wooden pin, ochre-red coarse tunic, worn dark leather apron, a big practical gauntlet of pale hardwood blocks, wooden gears and hemp rope on his right forearm.
+<Subject 2> is the thinker Mozi, a real actor whose look comes from <Picture 4> and whose face comes from <Picture 5>: a lean wiry man of about forty-five, sun-darkened skin, close-cropped hair, small tuft of beard, black coarse robe, a very long off-white cloth belt, straw sandals.
+<Subject 3> is the real street set seen in <Picture 1>, with a collapsed tower, broken timber and thick settling dust.
+<Video 1> is the previous part of the same fight; the target video continues directly from its end.
+<Picture 1> is the first frame of [Shot 1] and the final frame of <Video 1>.
+<Picture 6> is the last frame of [Shot 1]: both fists stopped just short of the other man's nose, the belt parted and falling between them.
+
+summary:
+[video continuation + keyframe completion + reference generation] In one unbroken live-action take the two men, still tied together by the belt, step off the log and trade three heavy blows at arm's length, every one of them landing, then stop their last punches just short of each other's faces on <Picture 6>.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - face, topknot, beard, tunic, leather apron and wooden gauntlet are retained.
+<Subject 2> (appears in [Shot 1]): fully_preserved - face, cropped hair, black robe and off-white belt are retained.
+<Subject 3> (appears in [Shot 1]): fully_preserved - the street, dust and sunlight are retained.
+<Video 1>: partially_preserved - its movement, light and dust carry on into the new footage.
+<Picture 1> ([Shot 1] first frame): fully_preserved - the video begins exactly from this frame.
+<Picture 6> ([Shot 1] last frame): fully_preserved - the video ends on this frame.
+
+detailed_description:
+The target video is a live-action period martial-arts film in vertical 9:16, real stunt performers, natural sunlight, 35mm film grain, muted earthy colours, true body weight and natural motion blur. It is one continuous take; the camera pushes in quickly until both men fill the frame from the knees up, side by side in profile, standing within touching distance and facing each other the whole time. The belt runs taut from the waist of <Subject 2> to the wooden gauntlet of <Subject 1>. Every blow makes full physical contact and visibly moves the body it hits.
+[Shot 1] The shot begins from <Picture 1>. Both men leap off the log and land face to face. One: <Subject 1> swings the wooden gauntlet and it crashes into the crossed forearms of <Subject 2>; dust bursts off the black sleeves and <Subject 2> is driven back a full step. Two: <Subject 2> pulls himself back in on the belt and drives his elbow deep into the leather apron; <Subject 1> folds forward with the breath knocked out of him. Three: <Subject 1> straightens with a shoulder ram into the chest of <Subject 2>, and their bodies thud together and rebound. Both plant their feet, draw back and throw one last full punch at the same moment, and the two fists stop dead a finger's width from the two noses. The belt parts in the middle and drops. The shot ends on <Picture 6>.
+
+overall_soundscape:
+Feet landing on stone, a heavy wooden blow on forearms, an elbow thudding into leather, a hard grunt, two bodies colliding, two whooshing punches, then sudden silence, soft cloth falling, two men breathing hard.
+
+non_diegetic_music:
+N/A

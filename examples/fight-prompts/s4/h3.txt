@@ -1,0 +1,30 @@
+subject_definitions:
+<Subject 1> is the craftsman Lu Ban, a real actor whose look comes from <Picture 2> and whose face comes from <Picture 3>: a tall heavy man of about fifty, short grey beard, high topknot with a wooden pin, ochre-red coarse tunic, worn dark leather apron, a big practical gauntlet of pale hardwood blocks, wooden gears and hemp rope on his right forearm.
+<Subject 2> is the thinker Mozi, a real actor whose look comes from <Picture 4> and whose face comes from <Picture 5>: a lean wiry man of about forty-five, sun-darkened skin, close-cropped hair, small tuft of beard, black coarse robe, a very long off-white cloth belt, straw sandals.
+<Subject 3> is the timber cage trap in <Picture 6>: about three metres wide, thick square beams that slot through one another like a giant wooden puzzle lock, narrow gaps between them.
+<Subject 4> is the real street set in <Picture 7>: packed earth and cracked stone slabs, timber scaffolds, wooden towers, grey-tiled workshops, stacked logs, hard side sunlight and floating dust.
+<Video 1> is the previous part of the same fight; the target video continues directly from its end.
+<Picture 1> is the first frame of [Shot 1] and the final frame of <Video 1>.
+<Picture 8> is the last frame of [Shot 1]: inside the dark cage, thin sunbeams through the gaps, <Subject 2> alone, gripping the taut belt that runs out through a gap.
+
+summary:
+[video continuation + keyframe completion + reference generation] The fight of <Video 1> goes on without a break in one unbroken live-action take. <Subject 1> uses the pull of the belt to swing back and smash a hidden trigger; the beams of <Subject 3> shoot up from the ground and lock <Subject 2> inside. The take ends on <Picture 8>.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - face, topknot, beard, tunic, leather apron and wooden gauntlet are retained.
+<Subject 2> (appears in [Shot 1]): fully_preserved - face, cropped hair, black robe and off-white belt are retained.
+<Subject 3> (appears in [Shot 1]): fully_preserved - its thick square beams, notches and narrow gaps are retained.
+<Subject 4> (appears in [Shot 1]): partially_preserved - the street and sunlight are retained while beams burst out of the ground.
+<Video 1>: partially_preserved - its movement, light and speed carry on into the new footage.
+<Picture 1> ([Shot 1] first frame): fully_preserved - the video begins exactly from this frame.
+<Picture 8> ([Shot 1] last frame): fully_preserved - the video ends on this frame.
+
+detailed_description:
+The target video is a live-action period martial-arts film in vertical 9:16, real stunt performers on a real dusty set, natural sunlight, 35mm film grain, muted earthy colours, true body weight and natural motion blur. It is a single continuous take with a fast tracking camera kept close, so that both fighters fill most of the frame height as large, clear figures, the long off-white belt always running from the waist of <Subject 2> to the wooden gauntlet of <Subject 1>. The fight runs at ferocious speed as five big, distinct moves, each with a hard visible impact that directly triggers the next. 
+[Shot 1] The shot begins from <Picture 1> and carries on the motion of <Video 1>. One: the taut belt stops <Subject 1> in mid-air and yanks <Subject 2> off the wheel; the wheel rolls away and crashes into a wall behind them. Two: <Subject 1> lands on his feet, swings <Subject 2> around him on the belt like a hammer and throws him onto a square of timber set in the ground. Three: <Subject 1> slams the gauntlet down on a wooden peg and thick square beams shoot up out of the earth on every side of <Subject 2>. Four: <Subject 2> kicks one beam away, blocks a second with his forearm and slips under a third, but the beams slot through one another faster and faster, clack, clack, clack. Five: the last beam slams home across the top and <Subject 3> is complete around him; the camera pushes straight in through a narrow gap into the darkness, where <Subject 2> closes both fists around the belt. The shot ends on <Picture 8>.
+
+overall_soundscape:
+Cloth snapping tight, a wooden wheel crashing into a wall, a heavy body thud, a peg hammered down, thick beams bursting from earth, fast wooden clacks locking one after another, one last deep wooden slam, then muffled quiet and breathing.
+
+non_diegetic_music:
+N/A
