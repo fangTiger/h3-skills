@@ -37,6 +37,28 @@ python -m pytest -q       # 离线测试，不花钱
 
 **API 只认付费积分。** RunningHub 的免费积分不能用于 API，提交时会报 821。
 
+## 装打斗插件（拍打戏才需要）
+
+1. 从 [RunningHub](https://www.runninghub.cn/model/public/2088138544614297601) 取得插件文件，放到 `~/.h3shorts/loras/bunny-combat.safetensors`。
+2. 在同一目录建 `loras.json`：
+
+```json
+{
+  "bunny-combat": {
+    "file": "bunny-combat.safetensors",
+    "weight": 0.6,
+    "trigger": "prfight1",
+    "trigger_final": "prfin1",
+    "author": "四只兔子",
+    "credit": "发布时署名：LoRA by 四只兔子"
+  }
+}
+```
+
+3. 在那一段的 `short.json` 里写 `"variants": {"fight": [{"lora": "bunny-combat", "weight": 0.7}]}`。第一次用会自动上传到你的 RunningHub。
+
+触发词由工具自动加，所以 `examples/` 里的打斗提示词没有写。拿去别处用，要自己在 `detailed_description` 开头加上 `prfight1`。
+
 ## 跑一遍案例
 
 ```bash
@@ -73,7 +95,7 @@ python -m h3shorts finish examples/blind-date                 # 放大出正式�
 - 打斗插件 bunny-combat：四只兔子，[RunningHub](https://www.runninghub.cn/model/public/2088138544614297601)。
 - 反应镜头、锁定卡、道具写实际尺寸这几条，受 [Miller 的长文](https://x.com/TuyetloanP81840/status/2119326884505043274) 启发，写法是我们自己的。
 
-工作流和插件的文件都不在本仓库里，工具运行时按编号去取，权利归原作者。
+工作流和插件的文件都不在本仓库里，权利归原作者。工作流由工具按编号去取，插件要自己下载，装法见上面“装打斗插件”。
 
 ## 一起改
 
