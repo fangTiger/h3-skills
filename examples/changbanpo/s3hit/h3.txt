@@ -1,0 +1,30 @@
+subject_definitions:
+<Subject 1> is the warrior Zhao Yun, a real actor whose look comes from <Picture 2> and whose face comes from <Picture 3>: a tall, lean, powerful man of about thirty, sharp dark brows, black hair in a high ponytail tied with a long white ribbon, fitted silver armour, narrow-sleeved white robe, white cloak hanging behind his shoulders. His spear is 2.7 metres long: dark wooden shaft, steel head with a small tuft of white horsehair, plain iron butt. His armour is muddy and his cloak is torn.
+<Subject 2> is the Cao cavalryman in <Picture 4>, in dirty black-iron armour and black helmet, a long plain lance couched under his right arm, riding <Subject 3>.
+<Subject 3> is the war horse in <Picture 4>: a tall dark-brown horse, black mane and tail, small white patch on the forehead, old brown leather saddle and reins.
+<Subject 4> are the Cao foot soldiers in <Picture 5>: dirty black-iron lamellar armour, dark grey cloth, black helmets, long spears, wooden shields.
+<Subject 5> is the baby bundle: a one-year-old baby in a softly creased 45-centimetre vermilion cloth swaddle with a vermilion hood hiding the face, bound upright on the breastplate of <Subject 1> by two crossed white cloth straps.
+<Picture 1> is the first frame of [Shot 1]: <Subject 1> on one knee, holding up crossed enemy spears with his own shaft.
+<Picture 6> is the last frame of [Shot 1]: <Subject 1> with his left hand on the saddle of the riderless <Subject 3>, the rider lying in the mud behind.
+
+summary:
+[keyframe completion + reference generation] One unbroken take: <Subject 1> throws off the spears, braces the butt of his spear against the ground, and the charging rider is smashed out of the saddle by the full speed of his own horse.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - face, high ponytail, white ribbon, muddy silver armour, torn cloak and spear are retained.
+<Subject 2> (appears in [Shot 1]): fully_preserved - black armour, helmet and lance are retained.
+<Subject 3> (appears in [Shot 1]): fully_preserved - dark-brown coat, white forehead patch, brown saddle and reins are retained.
+<Subject 4> (appears in [Shot 1]): fully_preserved - black armour, helmets, spears and shields are retained.
+<Subject 5> (appears in [Shot 1]): fully_preserved - vermilion cloth, crossed white straps and place on his chest are retained.
+<Picture 1> ([Shot 1] first frame): fully_preserved - the video begins exactly from this frame.
+<Picture 6> ([Shot 1] last frame): fully_preserved - the video ends exactly on this frame.
+
+detailed_description:
+The target video is a live-action Three Kingdoms war film in vertical 9:16, real stunt performers, real armour, real mud, natural dusty light, 35mm film grain, muted iron-black and earth-yellow colours, true body weight and natural motion blur. It is a single continuous take with one handheld camera. The camera stays close to <Subject 1> at chest height and swings to his side as the horse arrives, so that the man, the spear and the rider are all in full view at the moment of impact. The action is violent and heavy; every force has a visible source.
+[Shot 1] The shot begins from <Picture 1>. One: hoofbeats pound in from the left; the eyes and head of <Subject 1> snap toward them, and he sees <Subject 2> on <Subject 3> coming at a full gallop straight at him, lance point first. Two: he roars and drives up from the knee; the crossed spears fly apart and the men holding them are thrown on their backs. Three: he plants his right foot behind him, jams the iron butt of his spear into the mud against that foot, drops low and levels the point at the chest of the rider, both hands locked on the shaft. Four: the horse thunders in at full speed; the spear point strikes the middle of the breastplate of <Subject 2> with a tremendous iron crash; the shaft bends like a drawn bow, the boots of <Subject 1> are driven back through the mud, and the rider is stopped dead in the air while his horse runs on beneath him: he is ripped out of the saddle, folded over the spear, his legs fly up higher than his head, the shaft springs straight and hurls him three metres backward, and he slams down flat on his back in an explosion of mud and lies still, his lance spinning away. Five: the riderless <Subject 3> skids and wheels to a stop beside <Subject 1>; he strides to it with his spear in his right hand and slaps his left hand onto the saddle. The shot ends on <Picture 6>.
+
+overall_soundscape:
+Straining breath, hoofbeats rushing closer and louder, a fierce roar, shafts clattering apart, an iron butt driven into mud, a huge iron crash, a wooden shaft creaking and springing back, a heavy body slamming into mud, a horse neighing and skidding, a hand slapping leather, a baby crying under cloth.
+
+non_diegetic_music:
+N/A

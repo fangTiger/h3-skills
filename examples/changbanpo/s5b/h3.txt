@@ -1,0 +1,26 @@
+subject_definitions:
+<Subject 1> is the warrior Zhao Yun, a real actor whose look comes from <Picture 2> and whose face comes from <Picture 3>: a tall, lean, powerful man of about thirty, sharp dark brows, black hair in a high ponytail tied with a long white ribbon, scratched, dented silver armour smeared with mud, a narrow-sleeved off-white robe stained with mud and dark brown blood, a torn, dirty off-white cloak full of holes, cuts and grime on his face. His spear is 2.7 metres long: dark wooden shaft, steel head with a small tuft of white horsehair, plain iron butt.
+<Subject 2> is the horse in <Picture 5>, ridden by <Subject 1>: a tall dark-brown war horse, black mane and tail, small white patch on the forehead, old brown leather saddle and reins.
+<Subject 3> are the Cao soldiers in <Picture 4>: dirty black-iron lamellar armour, dark grey cloth, black helmets, long spears, wooden shields.
+<Subject 4> is the baby bundle: a one-year-old baby in a softly creased 45-centimetre vermilion cloth swaddle with a vermilion hood hiding the face, bound upright on the breastplate of <Subject 1> by two crossed white cloth straps.
+<Picture 1> is the first frame of [Shot 1]: <Subject 2> in mid-leap over a low wall of kneeling shield men whose shields face the horse and whose backs are toward the camera, <Subject 1> leaning forward in the saddle.
+
+summary:
+[keyframe completion + reference generation] The horse carries <Subject 1> and the baby clean over the last wall of shields, lands hard in the open, and leaves the army behind.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - face, cuts, grime, high ponytail, muddy armour, stained robe, torn dirty cloak and spear are retained in every frame.
+<Subject 2> (appears in [Shot 1]): fully_preserved - dark-brown coat, white forehead patch, saddle and reins are retained.
+<Subject 3> (appears in [Shot 1]): fully_preserved - black armour, helmets, spears and shields are retained.
+<Subject 4> (appears in [Shot 1]): fully_preserved - vermilion cloth, crossed white straps and place on his chest are retained in every frame.
+<Picture 1> ([Shot 1] first frame): fully_preserved - the video begins exactly from this frame, with the same light, dirt and colours.
+
+detailed_description:
+The target video is a live-action Three Kingdoms war film in vertical 9:16, real stunt riders, a real horse, real armour, real mud, dim dusty grey-brown light, 35mm film grain, muted iron-black and earth-yellow colours, true body weight and natural motion blur. It is a single continuous take: a low camera in the open ground behind the backs of the shield men, which moves backward with the horse after it lands.
+[Shot 1] The shot begins from <Picture 1>, in the middle of the leap. The hooves of <Subject 2> clear the top edge of the shields; the kneeling men, backs to the camera, duck their heads and stare up as the belly of the horse passes over them. The front hooves hit the mud first with a heavy jolt, then the hind hooves; mud bursts up, the neck of the horse dips and rises, and <Subject 1> is thrown forward, catches himself over the saddle with his back curved round <Subject 4>, and straightens. One last spearman runs in from the side; <Subject 1> turns his head, sees him, and swings his spear shaft down across the man's lance, knocking it out of his hands. <Subject 2> gathers itself and gallops on toward the camera into empty ground, the white cloak streaming. Behind him <Subject 3> scramble up, run a few steps after him, and fall further and further back into the dust. He throws one look over his shoulder, then faces forward.
+
+overall_soundscape:
+A beat of rushing air, men gasping, four hooves slamming into mud, a horse grunting, harness jerking tight, a wooden lance knocked away, galloping hooves, shouting dropping away behind, wind, ragged breath, a baby crying under cloth.
+
+non_diegetic_music:
+N/A

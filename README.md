@@ -15,6 +15,7 @@
 | [`h3shorts/`](h3shorts/) | 命令行工具 |
 | [`examples/blind-date`](examples/blind-date/) | 完整案例《救场电话》：故事卡、参考图、提示词、剪辑表、真实账单 |
 | [`examples/fight-prompts`](examples/fight-prompts/) | 打斗片《解带为城》里最好的三段提示词 |
+| [`examples/changbanpo`](examples/changbanpo/) | 古装战场片《长坂坡》的四段提示词：[黄沙过渡](examples/changbanpo/s1c/h3.txt)、[四面围攻](examples/changbanpo/s2four/h3.txt)、[挑落骑兵](examples/changbanpo/s3hit/h3.txt)、[跃过盾墙](examples/changbanpo/s5b/h3.txt) |
 | [`docs/小样对比.md`](docs/小样对比.md) | 同图同种子的五条对比 |
 
 只想要写法，不想装工具，看两个 skill 就够了，换别的出片方式也能用。
@@ -32,7 +33,7 @@ cp .env.example .env      # 填 RUNNINGHUB_API_KEY
 python -m pytest -q       # 离线测试，不花钱
 ```
 
-在这个目录里打开 Claude Code，说“拍一条 20 秒的双人轻喜剧”，它就会按 `h3-video` 走。想在别的项目里用，把 `.claude/skills/` 下两个目录复制过去。
+在这个目录里打开 Claude Code，说“拍一条 30 秒的古装打戏”或“拍一条 20 秒的双人轻喜剧”，它就会按 `h3-video` 走。想在别的项目里用，把 `.claude/skills/` 下两个目录复制过去。
 
 **API 只认付费积分。** RunningHub 的免费积分不能用于 API，提交时会报 821。
 
@@ -62,7 +63,7 @@ python -m h3shorts finish examples/blind-date                 # 放大出正式�
 - 台词核对和自动字幕只支持苹果芯片（mlx-whisper），首次使用会下载约 1.6 GB 模型。其他机器能出片，字幕要自己写进 `cards`。
 - 只在 macOS 上实际用过。Linux 和 Windows 的字体路径写了，没测。
 - 只支持 9:16 成片。
-- 各类型的经验深浅不一：打斗和双人对白拍过，悬疑、古装、仙侠那几行还只是整理来的说法，skill 里都标了。
+- 各类型的经验深浅不一：一对一打斗、一个人打一群、双人对白拍过，悬疑、仙侠那几行还只是整理来的说法，skill 里都标了。
 
 ## 用到的别人的东西
 

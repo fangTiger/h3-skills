@@ -1,0 +1,26 @@
+subject_definitions:
+<Subject 1> is the warrior Zhao Yun, a real actor whose look comes from <Picture 2> and whose face comes from <Picture 3>: a tall, lean, powerful man of about thirty, sharp dark brows, black hair in a high ponytail tied with a long white ribbon, fitted silver armour, narrow-sleeved white robe, white cloak hanging behind his shoulders. His spear is 2.7 metres long: dark wooden shaft, steel head with a small tuft of white horsehair, plain iron butt.
+<Subject 2> are the Cao soldiers in <Picture 4>: dirty black-iron lamellar armour, dark grey cloth, black helmets, long spears, wooden shields.
+<Subject 3> is the baby bundle: a one-year-old baby in a softly creased 45-centimetre vermilion cloth swaddle with a vermilion hood hiding the face, bound upright on the breastplate of <Subject 1> by two crossed white cloth straps.
+<Picture 1> is the first frame of [Shot 1]: <Subject 1> from behind, sprinting at the front rank.
+<Picture 5> is the last frame of [Shot 1]: <Subject 1>, now muddy and torn, fighting inside a ring of soldiers under a dim sun.
+
+summary:
+[keyframe completion + reference generation] One unbroken take: <Subject 1> crashes into the front rank, the army closes round him and swallows him, thick dust sweeps across the lens, and when it thins he is deep inside the ring, filthy and torn, still fighting.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - face, high ponytail, white ribbon, silver armour, cloak and spear are retained.
+<Subject 2> (appears in [Shot 1]): fully_preserved - black armour, helmets, spears and shields are retained.
+<Subject 3> (appears in [Shot 1]): fully_preserved - vermilion cloth, crossed white straps and place on his chest are retained.
+<Picture 1> ([Shot 1] first frame): fully_preserved - the video begins exactly from this frame.
+<Picture 5> ([Shot 1] last frame): fully_preserved - the video ends exactly on this frame.
+
+detailed_description:
+The target video is a live-action Three Kingdoms war film in vertical 9:16, real stunt performers, real armour, real mud, natural dusty light, 35mm film grain, muted iron-black and earth-yellow colours, true body weight and natural motion blur. It is a single continuous take with one handheld camera. The camera runs close behind <Subject 1> and never stops moving forward.
+[Shot 1] The shot begins from <Picture 1>, at full sprint. <Subject 1> swings his shaft up under the levelled spears, throws them aside with a crash and drives his shoulder into the first shield, which goes down; he plunges through the hole into the ranks. <Subject 2> close in behind him from both sides at once, and the camera pushes in after him between their dark shoulders and shields, which slide past close to the lens. Boots churn up a thick wall of yellow-brown dust that rolls across the lens and fills the whole frame for a moment; inside it only shadows, flashes of steel and the red of <Subject 3> show. The camera pushes on through the dust, circling round to his front; the dust thins, the light behind it has turned to a low dim sun, and there is <Subject 1> in the middle of a ring of soldiers, armour smeared with mud, cloak torn, a body on the ground at his feet, beating down a spear in front of him while he looks round at one behind. The shot ends on <Picture 5>.
+
+overall_soundscape:
+Running boots, a crash of wooden shafts, a shoulder hitting a shield, a roar of many men closing in, muffled shouting inside rolling dust, steel scraping, hard breathing, a baby crying under cloth, a spear beaten down into mud.
+
+non_diegetic_music:
+N/A

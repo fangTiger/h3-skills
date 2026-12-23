@@ -1,0 +1,28 @@
+subject_definitions:
+<Subject 1> is the warrior Zhao Yun, a real actor whose look comes from <Picture 2> and whose face comes from <Picture 3>: a tall, lean, powerful man of about thirty, sharp dark brows, black hair in a high ponytail tied with a long white ribbon, loose sweat-wet strands across his forehead, fitted scratched silver armour, narrow-sleeved white robe, torn white cloak hanging behind his shoulders. He fights with both hands on a 2.7-metre spear: dark wooden shaft, steel head, small tuft of white horsehair.
+<Subject 2> are the Cao soldiers in <Picture 4>: dirty black-iron lamellar armour, dark grey cloth, black helmets, long spears, single-edged swords, wooden shields.
+<Subject 3> is the battlefield in <Picture 5>: open winter hillside, churned mud, drifting yellow dust, a low dim sun.
+<Subject 4> is the baby bundle: a one-year-old baby in a long, softly creased 45-centimetre vermilion cloth swaddle, narrow at the head and wider below, bound tight and upright on the breastplate of <Subject 1> from collarbone to belt by two crossed white cloth straps, a vermilion hood hiding the baby's face.
+<Picture 1> is the first frame of [Shot 1]: <Subject 1> in the middle of a ring of soldiers, beating down a spear in front while looking round at one behind.
+<Picture 6> is the last frame of [Shot 1]: <Subject 1> forced down on one knee, holding up crossed enemy spears with his own shaft.
+
+summary:
+[keyframe completion + reference generation] One unbroken live-action take from <Picture 1> to <Picture 6>. Ringed by about twenty soldiers who attack with spears and shields from the front, the back and both sides at once, <Subject 1> keeps turning and fights in every direction, until several spears come down on him together and press him to one knee.
+
+retention_analysis:
+<Subject 1> (appears in [Shot 1]): fully_preserved - face, high ponytail, white ribbon, fitted silver armour, white cloak and spear are retained.
+<Subject 2> (appears in [Shot 1]): fully_preserved - black armour, helmets, weapons and shields are retained.
+<Subject 3> (appears in [Shot 1]): fully_preserved - hillside, mud, dust and sunlight are retained.
+<Subject 4> (appears in [Shot 1]): fully_preserved - the vermilion cloth, crossed white straps and place on his chest are retained in every frame.
+<Picture 1> ([Shot 1] first frame): fully_preserved - the video begins exactly from this frame.
+<Picture 6> ([Shot 1] last frame): fully_preserved - the video ends on this frame.
+
+detailed_description:
+The target video is a live-action Three Kingdoms war film in vertical 9:16, real stunt performers, real armour, real mud, natural dusty sunlight, 35mm film grain, muted iron-black and earth-yellow colours, true body weight and natural motion blur. It is a single continuous take: one handheld camera at chest height circles smoothly round <Subject 1> at close distance, so the enemies on all four sides come into view in turn, with <Subject 1> large, whole and unobstructed in the middle of the frame. The fight runs at ferocious speed. About twenty of <Subject 2> form a tight moving ring one spear-length away; every one of them keeps both hands on his weapon and keeps stabbing, chopping or pressing in with his shield, from the front, the back and both sides at the same time, and when one falls the next man steps over him into his place while more come running out of the dust. <Subject 1> never faces one side for long: he drives every blow with both hands, his hips and his full weight, his head snaps from one attacker to the next, eyes narrowed, jaw clenched, teeth bared at every impact. Every blow lands with hard visible contact and the man who is hit is thrown down.
+[Shot 1] The shot begins from <Picture 1>, already at full speed. One: <Subject 1> beats the front spear down into the mud and in the same motion drives the iron butt of his spear backwards into the breastplate of the man stabbing from behind, who folds and drops. Two: a spear comes from the left and another from the right; he twists between them, both points pass his body, and he slams his shaft across both of them, then thrusts straight into the chest of the left spearman and throws him back into a shield bearer. Three: he whips the spear round in one full circle at arm's length; the shaft cracks against helmets and shields on every side, two men are knocked flat and the whole ring is forced back a step, then it closes in again at once from all sides. Four: he lunges at the thinnest place in the ring and runs one shield bearer down, but five spears swing down on him together from the front, the back and both sides; he throws his own shaft up across his head and catches them all with a crash. The weight drives his right knee into the mud; his arms shake, he bares his teeth and holds. The shot ends on <Picture 6>.
+
+overall_soundscape:
+Boots circling in mud, many men shouting, wooden shafts cracking together, an iron spear butt hitting a breastplate, a body falling, a long shaft whistling round and knocking on helmets and shields, a fierce roar, several heavy shafts crashing down on one, a knee hitting mud, straining breath, a baby crying close by under cloth.
+
+non_diegetic_music:
+N/A
