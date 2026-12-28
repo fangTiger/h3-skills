@@ -10,7 +10,7 @@
 
 | 位置 | 作用 |
 |---|---|
-| [`.claude/skills/h3-video`](.claude/skills/h3-video/SKILL.md) | 从立项到交付的 6 步流程、审片清单、补救顺序、预算怎么报 |
+| [`.claude/skills/h3-video`](.claude/skills/h3-video/SKILL.md) | 从立项到交付的 6 步流程、审片清单、补救顺序、预算怎么报、科普旁白片的做法 |
 | [`.claude/skills/h3-prompt`](.claude/skills/h3-prompt/SKILL.md) | 六段式提示词，分对白情绪、切镜续拍、打斗、类型画风四份参考 |
 | [`h3shorts/`](h3shorts/) | 命令行工具 |
 | [`examples/blind-date`](examples/blind-date/) | 完整案例《救场电话》：故事卡、参考图、提示词、剪辑表、真实账单 |
@@ -85,7 +85,7 @@ python -m h3shorts finish examples/blind-date                 # 放大出正式�
 - 台词核对和自动字幕只支持苹果芯片（mlx-whisper），首次使用会下载约 1.6 GB 模型。其他机器能出片，字幕要自己写进 `cards`。
 - 只在 macOS 上实际用过。Linux 和 Windows 的字体路径写了，没测。
 - 只支持 9:16 成片。
-- 各类型的经验深浅不一：一对一打斗、一个人打一群、双人对白拍过，悬疑、仙侠那几行还只是整理来的说法，skill 里都标了。
+- 各类型的经验深浅不一：一对一打斗、一个人打一群、双人对白、科普旁白拍过，悬疑、仙侠那几行还只是整理来的说法，skill 里都标了。
 
 ## 用到的别人的东西
 
