@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>封面 16:10</title>
+<link rel="stylesheet" href="src/style.css">
+<style>
+  #stage { width: 1920px; height: 1200px; }
+  #glow { right: -210px; top: -260px; width: 1250px; height: 1150px; }
+  .big { position: absolute; left: 110px; top: 170px; font: 800 140px/1.2 var(--cn); letter-spacing: 4px; white-space: nowrap; }
+  .big em { font-style: normal; color: var(--coral); }
+  .sub { position: absolute; left: 116px; top: 560px; font: 600 52px var(--cn); color: #4a4741; white-space: nowrap; }
+</style></head>
+<body><div id="stage"><div id="glow"></div>
+<div class="big">不用剪辑软件<br><em>代码做视频</em></div>
+<div class="sub">写稿、对时间、出片，三步一条</div>
+<div id="layer"></div>
+</div>
+<script type="module">
+// 16:10 封面（1920×1200）；中间 1080 高裁出来就是 16:9，上下各留 60 不放字
+import { h } from './src/core.js'
+import { idCard, pill, ic, C } from './src/ui.js'
+import { Mascot } from './src/mascot.js'
+const L = document.getElementById('layer')
+// 封面不跑逐帧更新：坐标是中心点，偏移要手动写进去
+const fix = (el, extra = '') => { el.style.transform = 'translate(-50%,-50%)' + extra; return el }
+const body = (icon, col, t) => [ic(icon, 60, col), h('div', { style: { font: '700 34px var(--cn)' } }, t)]
+L.append(fix(idCard(330, 900, 420, 260, C.coral, 'Script', '写稿', body('pen', C.coral, '一句一件事'))))
+L.append(fix(idCard(800, 900, 420, 260, C.blue, 'Timing', '对时间', body('loop', C.blue, '说到才出现'))))
+L.append(fix(idCard(1570, 640, 420, 260, C.teal, 'Render', '出片', body('film', C.teal, '逐帧截图')), ' rotate(3deg)'))
+L.append(fix(pill(1570, 400, '全部开源', 'dark', [ic('tool', 30, '#fff')]), ' scale(1.25)'))
+const m = new Mascot(L); m.key(0, 1190, 1070, { look: 1 }); m.update(0.5)
+m.el.style.transform = 'scale(1.5)'
+await document.fonts.ready
+await Promise.all([...document.images].map(im => im.complete ? 0 : new Promise(r => { im.onload = im.onerror = r })))
+window.READY = true
+</script></body></html>

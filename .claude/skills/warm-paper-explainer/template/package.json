@@ -1,0 +1,14 @@
+{
+  "name": "warm-paper-video",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "tts": "python3 tools/tts.py",
+    "timeline": "node tools/timeline.mjs",
+    "video": "node tools/render.mjs --video --fps 60 --scale 2 --workers 4",
+    "preview": "node tools/render.mjs --video --fps 30 --scale 1 --workers 4",
+    "mix": "python3 tools/mix.py",
+    "cover": "node tools/shot-cover.mjs"
+  },
+  "devDependencies": { "playwright": "^1.65.2" }
+}

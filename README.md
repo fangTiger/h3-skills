@@ -1,6 +1,6 @@
 # h3-skills
 
-用 Claude Code 和 MiniMax H3 拍短片的两个 skill、两个二维画风 skill，加一个命令行工具。你当制片人，Claude 当总编：它写提示词、查错、出片、审片、剪辑，你只在三个地方拍板。
+用 Claude Code 和 MiniMax H3 拍短片的两个 skill、两个二维画风 skill，加一个命令行工具。另有一个做横屏讲解视频的 skill，不用 H3。你当制片人，Claude 当总编：它写提示词、查错、出片、审片、剪辑，你只在三个地方拍板。
 
 这里的规矩大多是返工换来的，每条都标了是我们拍过的、别人测过的，还是只是推断。
 
@@ -14,6 +14,7 @@
 | [`.claude/skills/h3-prompt`](.claude/skills/h3-prompt/SKILL.md) | 六段式提示词，分对白情绪、切镜续拍、打斗、类型画风四份参考 |
 | [`.claude/skills/style-nongcai`](.claude/skills/style-nongcai/SKILL.md) | 画风：浓彩怪谈，只验证过静态图 |
 | [`.claude/skills/style-huilan`](.claude/skills/style-huilan/SKILL.md) | 画风：灰蓝排线，只验证过静态图 |
+| [`.claude/skills/warm-paper-explainer`](.claude/skills/warm-paper-explainer/SKILL.md) | 横屏讲解视频：画面用代码画，不用视频模型 |
 | [`h3shorts/`](h3shorts/) | 命令行工具 |
 | [`examples/blind-date`](examples/blind-date/) | 完整案例《救场电话》：故事卡、参考图、提示词、剪辑表、真实账单 |
 | [`examples/fight-prompts`](examples/fight-prompts/) | 打斗片《解带为城》里最好的三段提示词 |
@@ -29,6 +30,12 @@
 | <img src=".claude/skills/style-nongcai/examples/t1_clerk.jpg" width="300" alt="头顶算盘的青脸账房先生，坐在旧账本堆里"> | <img src=".claude/skills/style-huilan/examples/a2_crowd.jpg" width="300" alt="雨天黑伞人海里，抱着明黄小书包的父亲"> |
 
 对 Claude 说“用 style-nongcai 画风画……”就行。出图用 Codex CLI，走 ChatGPT 订阅额度。**还没拍过视频，动起来会不会闪不知道**，拍了欢迎告诉我们。
+
+## 用代码做讲解视频
+
+<img src=".claude/skills/warm-paper-explainer/examples/frames.jpg" width="620" alt="暖纸讲解风的四个画面：米白底、白色卡片和一只像素场记板">
+
+`warm-paper-explainer` 做教程、工作流演示这类**横屏**视频：写好口播稿，画面跟着旁白一样样出现，浏览器逐帧截图拼成片，最高 4K60。不花积分，自带一条示例，照着 [SKILL.md](.claude/skills/warm-paper-explainer/SKILL.md) 装好就能出片。没有竖版。
 
 ## 安装
 
@@ -105,6 +112,7 @@ python -m h3shorts finish examples/blind-date                 # 放大出正式�
 - 打斗插件 bunny-combat：四只兔子，[RunningHub](https://www.runninghub.cn/model/public/2088138544614297601)。
 - 反应镜头、锁定卡、道具写实际尺寸这几条，受 [Miller 的长文](https://x.com/TuyetloanP81840/status/2119326884505043274) 启发，写法是我们自己的。
 - 两个画风分别受 B 站《今天有神仙来视察》和动画短片《天通苑》启发，只学画法；样图里的角色和场景都是我们自己的，与原作者无关。
+- 暖纸讲解风的画法受 X 上 `ApriloneHS` 的一条讲解短片启发，吉祥物、图形和文案都是自己的，与原作者无关。
 
 工作流和插件的文件都不在本仓库里，权利归原作者。工作流由工具按编号去取，插件要自己下载，装法见上面“装打斗插件”。
 
